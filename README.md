@@ -376,18 +376,6 @@ custom_agent = SmartSectionAgent(
 - Content truncation for large sections may limit analysis depth
 - Scoring is currently heuristic-based and may benefit from more sophisticated ML models
 
-## License
-
-[Specify your license here]
-
-## Contributing
-
-[Specify contribution guidelines here]
-
-## Support
-
-For issues or questions, please [specify support channel].
-
 ## Acknowledgments
 
 Built with the [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk) by Anthropic.
